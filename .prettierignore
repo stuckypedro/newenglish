@@ -1,0 +1,22 @@
+# Dependencias
+node_modules
+
+# Build do Next.js
+.next
+out
+build
+dist
+
+# Arquivos gerados
+next-env.d.ts
+*.tsbuildinfo
+
+# Lock files
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Outros
+.git
+.vercel
+coverage
